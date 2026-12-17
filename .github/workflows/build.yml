@@ -12,7 +12,9 @@ jobs:
 
       - name: Extract project
         run: unzip -q ./*.zip
-
+      - name: Fix missing import
+        run: |
+          sed -i 's/^import net.minecraft.client.renderer.RenderType;/import net.minecraft.client.renderer.RenderStateShard;\nimport net.minecraft.client.renderer.RenderType;/' autodiviner/src/main/java/com/autodiviner/client/ModRenderTypes.java
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
