@@ -29,4 +29,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: autodiviner-jar
-          path: autodiviner/build/libs/*.jara
+          path: autodiviner/build/libs/*.jar
